@@ -1,0 +1,97 @@
+[
+    {
+        "question": "What is 2 + 2?",
+        "options": ["3", "4", "5", "6"],
+        "answer": "4"
+    },
+    {
+        "question": "What is the capital of Nigeria?",
+        "options": ["Lagos", "Abuja", "Kano", "Ibadan"],
+        "answer": "Abuja"
+    },
+    {
+        "question": "Which data type is a list enclosed in?",
+        "options": ["{}", "()", "[]", "<>"],
+        "answer": "[]"
+    },
+    {
+        "question": "What does JSON stand for?",
+        "options": [
+            "JavaScript Object Notation",
+            "Java Standard Output Node",
+            "Joint System Object Network",
+            "JavaScript Ordered Numbers"
+        ],
+        "answer": "JavaScript Object Notation"
+    },
+    {
+        "question": "What is 9 x 3?",
+        "options": ["18", "27", "36", "21"],
+        "answer": "27"
+    },
+    {
+        "question": "Which planet is known as the Red Planet?",
+        "options": ["Venus", "Mars", "Jupiter", "Saturn"], 
+        "answer": "Mars"
+    },
+    {
+        "question": "In Python, which keyword defines a function?",
+        "options": ["func", "def", "function", "lambda"],
+        "answer": "def"
+    },
+    {
+        "question": "What is the boiling point of water at sea level (Celsius)?",
+        "options": ["90", "100", "110", "120"],
+        "answer": "100"
+    },
+    {
+        "question": "Which method adds an item to the end of a Python list?",
+        "options": ["add()", "push()", "append()", "insert()"],
+        "answer": "append()"
+    },
+    {
+        "question": "What is the largest ocean on Earth?",
+        "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+        "answer": "Pacific"
+    },
+    {
+        "question": "How many continents are there?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "7"
+    },
+    {
+        "question": "Which symbol is used for comments in Python?",
+        "options": ["//", "#", "--", "/*"],
+        "answer": "#"
+    },
+    {
+        "question": "What is 15 - 7?",
+        "options": ["6", "7", "8", "9"],
+        "answer": "8"
+    },
+    {
+        "question": "Which language is this quiz app written in?",
+        "options": ["Java", "C++", "Python", "Ruby"],
+        "answer": "Python"
+    },
+    {
+        "question": "What gas do plants primarily absorb for photosynthesis?",
+        "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+        "answer": "Carbon Dioxide"
+    },
+    {
+        "question": "What is the square root of 64?",
+        "options": ["6", "7", "8", "9"],
+        "answer": "8"
+    },
+    {
+        "question": "Which built-in function returns the number of items in a list?",
+        "options": ["count()", "len()", "size()", "length()"],
+        "answer": "len()"
+    },
+    {
+        "question": "What is the currency of Japan?",
+        "options": ["Won", "Yuan", "Yen", "Ringgit"],
+        "answer": "Yen"
+    }
+]
